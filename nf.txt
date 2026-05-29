@@ -1,0 +1,580 @@
+
+Build a complete, production-ready AI platform called **CyberClaw AI** — an advanced desktop, web, and mobile AI assistant designed for software developers, cybersecurity professionals, Linux users, system administrators, DevOps engineers, students, researchers, and power users.
+
+The platform must combine the capabilities of an AI coding assistant, AI terminal assistant, AI research assistant, AI automation platform, AI system manager, and AI learning companion into one unified ecosystem.
+
+---
+
+# DESIGN REQUIREMENTS
+
+Create a futuristic, premium, modern interface.
+
+Design Style:
+
+* Glassmorphism
+* Neumorphism
+* Cyberpunk-inspired accents
+* AI-inspired holographic effects
+* 3D interactive elements
+* Smooth animations
+* Particle effects
+* Dynamic gradients
+* Responsive layouts
+* Dark Mode
+* Light Mode
+* OLED Mode
+
+Colors:
+
+* Deep Black
+* Midnight Blue
+* Neon Cyan
+* Electric Purple
+* Soft Silver
+* White
+
+Effects:
+
+* Animated backgrounds
+* Floating cards
+* Motion blur
+* Gradient borders
+* Animated graphs
+* Interactive widgets
+* GPU-accelerated transitions
+
+---
+
+# USER SYSTEM
+
+Create complete authentication:
+
+* Email login
+* Username login
+* Password login
+* Google Sign-In
+* GitHub Sign-In
+* Microsoft Sign-In
+* Passkeys
+* Multi-factor authentication
+* Biometric authentication
+* Session management
+
+User Roles:
+
+* Admin
+* Developer
+* Security Researcher
+* Student
+* Enterprise User
+* Guest
+
+---
+
+# AI CORE
+
+The AI must function as:
+
+### Coding Assistant
+
+* Generate code
+* Explain code
+* Refactor code
+* Fix bugs
+* Generate projects
+* Create APIs
+* Create databases
+* Write tests
+* Optimize performance
+
+Supported Languages:
+
+* Python
+* Rust
+* Go
+* TypeScript
+* JavaScript
+* Java
+* Kotlin
+* Swift
+* Dart
+* PHP
+* C
+* C++
+* C#
+* Bash
+* PowerShell
+
+---
+
+# TERMINAL ASSISTANT
+
+Support:
+
+* Linux
+* Windows
+* macOS
+
+Features:
+
+* Command generation
+* Command explanation
+* Shell automation
+* Batch automation
+* Script generation
+* SSH management
+* Remote execution
+* Server monitoring
+* Container management
+
+Supported shells:
+
+* Bash
+* Zsh
+* Fish
+* PowerShell
+* CMD
+
+---
+
+# CYBERSECURITY MODULE
+
+Provide defensive and educational security features:
+
+* Security audits
+* Configuration analysis
+* Secure coding reviews
+* Vulnerability explanations
+* Threat intelligence summaries
+* Log analysis
+* Network monitoring
+* Security compliance checks
+* Incident response guidance
+* Malware behavior analysis in isolated sandbox environments
+* Security awareness training
+
+Supported domains:
+
+* Web Security
+* Cloud Security
+* Application Security
+* Mobile Security
+* Network Security
+* DevSecOps
+
+---
+
+# AI FILE SYSTEM
+
+Features:
+
+* Smart search
+* File organization
+* Duplicate detection
+* Document summarization
+* Intelligent tagging
+* Version history
+* Cloud synchronization
+* File recovery
+
+Supported files:
+
+* PDF
+* DOCX
+* TXT
+* CSV
+* JSON
+* XML
+* Images
+* Videos
+* Archives
+
+---
+
+# AI RESEARCH ENGINE
+
+Capabilities:
+
+* Documentation lookup
+* Technical research
+* Article summarization
+* Knowledge graph generation
+* Learning path generation
+* Concept explanations
+* Interactive tutorials
+* Source citation system
+
+---
+
+# VOICE SYSTEM
+
+Features:
+
+* Speech-to-text
+* Text-to-speech
+* Voice commands
+* Natural conversation
+* Wake word detection
+* Multi-language support
+* Real-time transcription
+
+---
+
+# DEVELOPER TOOLS
+
+Integrations:
+
+* Git
+* GitHub
+* GitLab
+* Docker
+* Kubernetes
+* VS Code
+* JetBrains IDEs
+* Terminal environments
+
+Features:
+
+* Commit generation
+* Pull request summaries
+* Repository analysis
+* CI/CD monitoring
+* Code reviews
+* Dependency analysis
+
+---
+
+# SYSTEM MONITORING
+
+Real-time monitoring:
+
+* CPU usage
+* Memory usage
+* Disk usage
+* Network traffic
+* GPU usage
+* Battery status
+* Temperature monitoring
+
+Include:
+
+* Dashboards
+* Historical analytics
+* AI recommendations
+* Predictive maintenance
+
+---
+
+# MULTI-AGENT AI SYSTEM
+
+Create specialized AI agents:
+
+### Code Agent
+
+Handles programming tasks.
+
+### Research Agent
+
+Handles information gathering.
+
+### Security Agent
+
+Handles security analysis.
+
+### DevOps Agent
+
+Handles infrastructure and deployments.
+
+### Learning Agent
+
+Acts as a personal tutor.
+
+### Automation Agent
+
+Creates workflows and automations.
+
+Agents must collaborate automatically.
+
+---
+
+# KNOWLEDGE SYSTEM
+
+Include:
+
+* Long-term memory
+* Context awareness
+* User preferences
+* Project memory
+* Workspace memory
+* Conversation memory
+
+---
+
+# MARKETPLACE
+
+Create a plugin ecosystem:
+
+Users can install:
+
+* Coding tools
+* Research tools
+* Productivity tools
+* Documentation tools
+* Cloud integrations
+* AI extensions
+
+---
+
+# CLOUD FEATURES
+
+Support:
+
+* Cloud synchronization
+* Backup and restore
+* Team collaboration
+* Shared workspaces
+* Enterprise deployment
+* API access
+
+---
+
+# MOBILE APPLICATION
+
+Create companion apps for:
+
+* Android
+* iOS
+
+Features:
+
+* Voice assistant
+* Notifications
+* Project monitoring
+* Remote control
+* Cloud access
+
+---
+
+# TECHNOLOGY STACK
+
+Frontend:
+
+* React
+* Next.js
+* TypeScript
+* Tailwind CSS
+* Electron
+
+Backend:
+
+* Rust
+* Python
+* Node.js
+
+AI:
+
+* PyTorch
+* Transformers
+* LangGraph
+* Vector Databases
+* Local LLM support
+
+Database:
+
+* PostgreSQL
+* Redis
+
+Infrastructure:
+
+* Docker
+* Kubernetes
+
+---
+
+# MONETIZATION
+
+Plans:
+
+* Free
+* Pro
+* Team
+* Enterprise
+
+Features:
+
+* API subscriptions
+* Plugin marketplace revenue
+* Enterprise licensing
+* AI credits
+* Cloud storage plans
+
+---
+
+# FINAL OBJECTIVE
+
+Build CyberClaw AI as a powerful cross-platform AI operating environment that combines coding assistance, developer productivity, cybersecurity education, research, automation, system management, and intelligent workflows into one premium platform with enterprise-grade scalability, modern UI/UX, local AI support, cloud synchronization, voice control, and multi-agent collaboration.
+
+
+
+
+
+# AI Cybersecurity & Developer Assistant Prompt
+
+Build a next-generation AI desktop and web assistant called **CyberClaw AI**.
+
+The assistant should help developers, system administrators, cybersecurity professionals, students, and power users across Linux, Windows, and macOS.
+
+### Core Features
+
+* AI coding assistant
+
+  * Generate code
+  * Debug code
+  * Explain code
+  * Refactor code
+  * Create full applications
+
+* Terminal assistant
+
+  * Explain commands
+  * Generate commands
+  * Automate workflows
+  * Create shell scripts
+  * Manage Linux, Windows, and macOS systems
+
+* Cybersecurity assistant
+
+  * Security best practices
+  * Vulnerability explanations
+  * Log analysis
+  * Threat intelligence summaries
+  * Secure coding recommendations
+  * Network troubleshooting
+
+* System assistant
+
+  * Monitor CPU, RAM, Disk, GPU
+  * Detect software issues
+  * Optimize performance
+  * Generate maintenance reports
+
+* AI file manager
+
+  * Search files
+  * Organize folders
+  * Rename files intelligently
+  * Summarize documents
+
+* Voice assistant
+
+  * Speech-to-text
+  * Text-to-speech
+  * Voice commands
+
+* AI research engine
+
+  * Search documentation
+  * Explain technical concepts
+  * Summarize articles
+  * Create learning paths
+
+### Advanced Features
+
+* Multi-agent AI system
+* Offline mode
+* Local LLM support
+* Plugin marketplace
+* AI memory system
+* Custom workflows
+* API integrations
+* Docker management
+* Kubernetes support
+* GitHub integration
+* VS Code integration
+* SSH management
+* Cloud management
+* AI-generated dashboards
+* Mobile companion app
+
+### Recommended Tech Stack
+
+#### Frontend
+
+* TypeScript
+* React
+* Next.js
+* Tailwind CSS
+* Electron (Desktop App)
+
+#### Backend
+
+* Rust (high performance)
+* Python (AI & automation)
+* Node.js (API services)
+
+#### AI
+
+* Python
+* PyTorch
+* Transformers
+* LangGraph
+* Ollama
+* Open-source LLMs
+
+#### Databases
+
+* PostgreSQL
+* Redis
+* Vector Database
+
+### Programming Languages to Learn
+
+1. Python
+
+   * Best for AI, automation, cybersecurity tools
+
+2. Rust
+
+   * Fast, secure, ideal for system tools
+
+3. TypeScript
+
+   * Modern web and desktop applications
+
+4. Go
+
+   * Excellent for networking and cloud tools
+
+5. C++
+
+   * High-performance desktop software
+
+### Future Features
+
+* AI autonomous task execution
+* AI software engineer
+* AI bug hunter
+* AI documentation writer
+* AI project manager
+* AI penetration-testing lab simulator (for learning and authorized environments only)
+* AI DevOps engineer
+* AI cloud architect
+* AI code reviewer
+* AI reverse-engineering assistant
+* AI security dashboard
+* AI malware analysis sandbox
+
+### Development Roadmap
+
+1. Build basic chat assistant
+2. Add coding capabilities
+3. Add terminal integration
+4. Add local AI models
+5. Add file system access
+6. Add voice control
+7. Add multi-agent architecture
+8. Add cloud synchronization
+9. Add plugins/extensions
+10. Release desktop and mobile versions
+
+This approach is much more realistic than training a foundation model from scratch and can still produce a very powerful OpenClaw-style AI assistant.
